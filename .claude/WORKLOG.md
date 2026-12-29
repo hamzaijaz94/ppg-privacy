@@ -1,5 +1,7 @@
 # Work log (newest first)
 
+- **30 Dec 2026, 1:50 AM PKT (search round, "Improve SEO" task):** Both game pages had no link to Google Play. Paper Puzzle page: Play button, new title and description, short answers, VideoGame schema. Trap Master page rebuilt: Play button, 4 pictures, trap table, answers, schema; numbers match the LIVE version 1.0.0 (500 targets, 100 bosses). Links between the three games, new `sitemap.xml`. This repo is the main copy of these pages, not `store/site-index.html` in the game repos.
+  - **Next:** when Trap Master 1.1.0 is live, change to 1,000 targets, 200 bosses, 10 cities and the new pictures. When the iPhone versions are out, add the App Store links and iOS in the schema. No other page edits before 14 Jan.
 - **27 Dec 2026, 19:16 PKT:** Work log rule added in `.claude/CLAUDE.md`. No page changed.
 - **25 Dec 2026** (17bdfad): Trap Master privacy policy covers Sign in with Apple.
 - **25 Dec 2026** (7fc7232): Paper Puzzle game page, and where to find Account in the app.
