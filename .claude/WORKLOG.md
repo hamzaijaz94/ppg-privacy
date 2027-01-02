@@ -1,5 +1,6 @@
 # Work log (newest first)
 
+- **2 Jan 2027, 3:09 PM PKT:** Splash Dash support page `splash-dash/support.html` added for the App Store support address. No other page changed.
 - **2 Jan 2027, 1:17 AM PKT:** Splash Dash privacy policy and delete account pages added in `splash-dash/` (copies of `store/` in GameSubwayNewConcept), needed for its store listings. No other page changed.
 - **31 Dec 2026, 11:05 PM PKT:** App Store buttons added on both game pages on Hamza's ask (iPhone versions are live, store pages opened and checked), iOS in the schema and the first sentence. Titles and descriptions not changed (no edits before 14 Jan). Trap Master: iPhone 1.1.0 has 1,000 targets, Android 1.0.0 still 500.
 - **30 Dec 2026, 1:55 AM PKT:** file `google6dcae0038b1ffc82.html` added so Google Search Console (hamzaijaz94 Chrome) can show these pages. Never delete it.
